@@ -119,6 +119,8 @@ enum {
     MODEL_PHONE_LIST = 621,
     MODEL_PHONE_CONNECT = 628, MODEL_PHONE_MAIN = 629 /* raBoolModel */, MODEL_PHONE_REMOVE = 630,
     MODEL_PHONE_MAIN_TEXT = 636, MODEL_PHONE_DEL_LINE = 637, MODEL_PHONE_DEL_YES = 639, MODEL_PHONE_DEL_NO = 641,
+    MODEL_PHONES_TITLE = 667, MODEL_PHONES_ADD = 668, MODEL_PHONE_DEL_TITLE = 669, MODEL_ADD_TITLE = 670,
+    MODEL_PAIR_TITLE = 671,   /* the Dark mode page's title, 672, is cpl_hmi.cpp's DARK_M_TITLE */
     EVENT_PHONES = 634, EVENT_PHONE = 635, EVENT_PHONE_DEL = 642,
     /* "Add a phone": the steps before the code (an Info label), Next */
     ACTION_ADD_NEXT = 660, PAGE_ADD = 80, PAGE_ADD_FIRST = 81, PAGE_ADD_NEXT = 82,
@@ -134,6 +136,7 @@ enum {
     MODEL_STATUS = 382,
     MODEL_GAP = 386,         /* the blank line between the buttons and the status */
     MODEL_BTN_FIRST = 440,   /* 440..442: button labels, in CPL_W_BTN_* order */
+    MODEL_BTN_PHONES = 443,
     ACTION_SET_FIRST = 520, ACTION_SET_ROWS = 3,   /* 520..522: Settings and its rows (cicplay_hmi_settings 0..2) */
     ACTION_SET_MORE = 525, ACTION_SET_COUNT = 5,   /* 525 Dark mode, 526 CIC messages: cicplay_hmi_settings 3, 4 */
     PAGE_MAIN = 20, PAGE_MAIN_FIRST = 21,
@@ -350,6 +353,9 @@ static void sh_buttons(void* a) {
         b[cpl_word_put(b, 0, sizeof b, CPL_W_BTN_CONNECT + i, sh_lang)] = 0;
         sh_ui(a, MODEL_BTN_FIRST + i, b);
     }
+    char phones[64];
+    phones[cpl_word_put(phones, 0, sizeof phones, CPL_W_BTN_PHONES, sh_lang)] = 0;
+    sh_ui(a, MODEL_BTN_PHONES, phones);
     sh_ui(a, MODEL_GAP, " ");
 }
 static void sh_trigger_event(void* a, unsigned e) {

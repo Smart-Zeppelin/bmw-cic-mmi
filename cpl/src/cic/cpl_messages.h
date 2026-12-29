@@ -17,6 +17,7 @@
 #define CPL_MSG_BTN_CONNECT "Connect"
 #define CPL_MSG_BTN_DISCONNECT "Disconnect"
 #define CPL_MSG_BTN_SETTINGS "Settings"
+#define CPL_MSG_BTN_PHONES "Phones" /* also the title of the "Phones" page */
 
 /* ---- Connect ---- */
 #define CPL_MSG_UNSUPPORTED_VERSION "Unsupported Version" /* no profile */
@@ -64,6 +65,8 @@
 #define CPL_MSG_PHONE_REMOVE_ASK "Remove " /* + the phone's name + CPL_MSG_PHONE_REMOVE_END */
 #define CPL_MSG_PHONE_REMOVE_END "?"
 #define CPL_MSG_PHONE_KEEP "Cancel"
+#define CPL_MSG_PHONE_ADD "Add a phone" /* the button and the title of its page */
+#define CPL_MSG_PHONE_REMOVE_TITLE "Remove phone"
 /* ---- "Add a phone": the steps before the code. The texts with %s get the car's name as the iPhone lists it. ---- */
 #define CPL_MSG_ADD_STEPS "On the iPhone, turn on Bluetooth and Wi-Fi and open Settings > Bluetooth. If \"%s\" is listed there already, tap it and choose Forget This Device. Then press Next."
 #define CPL_MSG_ADD_WAIT "Now tap \"%s\" on the iPhone, under Settings > Bluetooth. The code shows here next."
@@ -73,6 +76,7 @@
 #define CPL_MSG_ADD_WAITING "Waiting for the iPhone..."
 /* ---- Bluetooth pairing page: the code to compare with the one the iPhone shows. The text (an Info label) is
  * CPL_MSG_PAIR_WITH + name + ". " + CPL_MSG_PAIR_ASK; the code is a line of its own under it ---- */
+#define CPL_MSG_PAIR_TITLE "Bluetooth pairing"
 #define CPL_MSG_PAIR_WITH "Pairing with " /* + the phone's name, or CPL_MSG_PAIR_NONAME */
 #define CPL_MSG_PAIR_NONAME "an iPhone"
 #define CPL_MSG_PAIR_CODE "Code: " /* + the 6 digits, "123 456" */
@@ -81,6 +85,7 @@
 #define CPL_MSG_PAIR_NO "No"
 #define CPL_MSG_PAIR_ENDED "Not paired: try again from the iPhone" /* no answer in time, or the iPhone ended it */
 /* ---- "Dark mode": its row in Settings ("Dark mode: " and the choice), its page's radio buttons and the line under them ---- */
+#define CPL_MSG_DARK_TITLE "Dark mode"
 #define CPL_MSG_DARK_ROW "Dark mode: "
 #define CPL_MSG_DARK_NEVER "Never"
 #define CPL_MSG_DARK_LIGHTS "With lights on"
